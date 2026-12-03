@@ -6,6 +6,10 @@ app = Flask(__name__)
 def Home():
     return "Hi Flask"
 
+@app.route('/about')
+def About():
+    return "Hi Flask, this is the About Page"
+
 if __name__ == '__main__':
-    app.run()
+    app.run(debug=True)
     
