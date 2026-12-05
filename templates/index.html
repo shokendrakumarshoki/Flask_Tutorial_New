@@ -12,7 +12,8 @@
   </head>
   <body>
     <h1>Hello, world!</h1>
-    <h2>I am trying to use bootstrap!</h2>
+    <h2>Today is {{ day_of_week }}.</h2>
+    <p>The current time is {{ current_time.strftime("%H:%M:%S") }}.</p>
 
     <script type="module" src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-+PW0IDVGGwmpaBQvcXY+W0BcpHpITFB3dSfSoGvDdHtLbrLpSbpGcvtQRM/BJpz+" crossorigin="anonymous"></script>
   </body>
