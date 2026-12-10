@@ -1,0 +1,21 @@
+4 main types of Databases are:
+1. Relational Databases (RDBMS): These databases store data in tables with rows and columns, 
+and they use Structured Query Language (SQL) for data manipulation. 
+Examples include MySQL, PostgreSQL, and Oracle Database.
+
+2. NoSQL Databases: These databases are designed for unstructured or semi-structured data
+    and do not use SQL as their primary query language. They are often used for big data 
+    and real-time web applications. Examples include MongoDB, Cassandra, and Redis.
+
+3. In-Memory Databases(Key-Value Databases): These databases store data in the main memory (RAM) rather than on disk, 
+which allows for faster data retrieval and processing. They are often used for caching and real-time analytics. 
+Examples include Redis and Memcached.
+
+4. Graph Databases: These databases are designed to represent and store data in the form of
+    graphs, with nodes, edges, and properties. They are particularly useful for applications that 
+    involve complex relationships between data points, such as social networks and recommendation engines. 
+    Examples include Neo4j and Amazon Neptune.
+    
+5. Blob store: Blob stores are designed to store large amounts of unstructured data, such as images, videos, 
+and documents. They are often used for cloud storage and content delivery. 
+Examples include Amazon S3, Google Cloud Storage, and Azure Blob Storage.
