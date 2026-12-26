@@ -2,9 +2,13 @@ from flask import Flask, request, render_template, redirect, render_template_str
 from datetime import datetime
 import pymongo
 from pymongo import MongoClient
+from dotenv import load_dotenv
+import os
 
-uri = "mongodb+srv://shokendrakumarshoki_db_user:e7SIf50gftpkWs90@programming.tlzpra5.mongodb.net/"
-client = pymongo.MongoClient(uri)
+load_dotenv()
+MONGO_URI = os.getenv("MONGO_URI")
+
+client = pymongo.MongoClient(MONGO_URI)
 db = client.test
 collection = db['Flask_Tutorials']
 

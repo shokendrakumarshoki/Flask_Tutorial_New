@@ -1,1 +1,22 @@
-{"name": "Monu", "age": "35"}
+[
+  {
+    "name": "shokendra",
+    "age": "30"
+  },
+  {
+    "age": "30",
+    "name": "shokendra"
+  },
+  {
+    "age": "40",
+    "name": "Monu"
+  },
+  {
+    "age": "30",
+    "name": "shokendra"
+  },
+  {
+    "age": "20",
+    "name": "fancy"
+  }
+]
