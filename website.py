@@ -1,4 +1,4 @@
-from flask import Flask, request, render_template
+from flask import Flask, request, render_template, redirect, render_template_string
 from datetime import datetime
 import pymongo
 from pymongo import MongoClient
@@ -18,10 +18,27 @@ def website():
 
 @app.route('/login', methods=['POST'])
 def login():
-    form_data = request.form.to_dict()
-    collection.insert_one(form_data)
-    print(form_data)
-    return 'Form data submitted successfully!'
+    error = None
+    if request.method == "POST":
+        try:
+            email = request.form.get("email", "").strip()
+            password = request.form.get("password", "").strip()
+            if not email:
+                raise ValueError("Email is required")
+            if not password:
+                raise ValueError("Password is required")
+
+            collection.insert_one({"email": email, "password": password})
+            return redirect("/success")  # 3. Redirect on success
+            
+        except Exception as e:
+            error = str(e)  # 4. Stay on same page and store error
+            
+    return render_template_string('<h3 class="h3 mb-3 fw-normal">Error</h3><p class="text-danger">{{ error }}</p>', error=error)
+
+@app.route("/success")
+def success():
+    return "<h1>Data submitted successfully</h1>"
 
 if __name__ == '__main__':
     app.run(debug=True)
